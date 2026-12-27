@@ -2,6 +2,18 @@
 
 A Unity editor plugin for VRChat avatars that deals with face tracking blendshapes, distributed as a VPM package through a VCC listing.
 
+<p align="center">
+  <a href="https://virtuallyaverage.github.io/UnifiedFaceTools/">
+    <img src="https://img.shields.io/badge/Add_to_VCC_or_ALCOM-Unified_Face_Tools-2ea44f?style=for-the-badge" alt="Add Unified Face Tools to VCC or ALCOM" height="44">
+  </a>
+</p>
+
+The button opens the listing page, which has an **Add to VCC** button. To add the listing by hand in VCC or ALCOM, use this URL:
+
+```
+https://virtuallyaverage.github.io/UnifiedFaceTools/index.json
+```
+
 **Status: early development.** The package can make left/right and upper/lower lip blendshapes from an avatar's ARKit blendshapes at build time, with no change to the avatar. It has no inspector yet: the settings are the plain fields of one component. It is tested on made-up meshes and on one real avatar, and not yet in a real upload. See [Docs/arkit-to-unified-expressions.md](Docs/arkit-to-unified-expressions.md) for what is built.
 
 ## Goals
@@ -41,7 +53,7 @@ The repository root is a Unity project, following VRChat's [template-package](ht
 2. Run the **Build Release** workflow. It tags the version and attaches the `.zip`, the `.unitypackage`, and `package.json` to a GitHub release.
 3. **Build Repo Listing** runs afterwards and publishes the listing to GitHub Pages.
 
-The listing URL to add in VCC or ALCOM is `https://<github-user>.github.io/<repo-name>/index.json`.
+The listing URL to add in VCC or ALCOM is `https://virtuallyaverage.github.io/UnifiedFaceTools/index.json`.
 
 ## License
 
