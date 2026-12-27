@@ -1,0 +1,6 @@
+# Ignore every package folder (the VRChat SDK and other VPM packages are
+# restored from vpm-manifest.json), then re-include the ones that live here.
+/*/
+# Only the bootstrapper is kept. It downloads the VPM resolver (com.vrchat.core.vpm-resolver), which is VRChat's code and is not committed.
+!com.vrchat.core.bootstrap
+!com.virtuallyaverage.unified-face-tools

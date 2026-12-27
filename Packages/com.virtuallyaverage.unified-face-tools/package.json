@@ -1,0 +1,15 @@
+{
+  "name": "com.virtuallyaverage.unified-face-tools",
+  "displayName": "Unified Face Tools",
+  "version": "0.0.1",
+  "unity": "2022.3",
+  "description": "Tools for face tracking blendshapes on VRChat avatars: converting ARKit blendshape sets to Unified Expressions, and authoring facial expressions.",
+  "author": {
+    "name": "virtuallyaverage",
+    "url": "https://github.com/virtuallyaverage"
+  },
+  "license": "MIT",
+  "vpmDependencies": {
+    "com.vrchat.avatars": ">=3.10.6"
+  }
+}

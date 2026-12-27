@@ -1,0 +1,30 @@
+{
+    "name": "UnifiedFaceTools.Editor.Tests",
+    "rootNamespace": "UnifiedFaceTools.Editor.Tests",
+    "references": [
+        "UnifiedFaceTools.Core",
+        "UnifiedFaceTools.Runtime",
+        "UnifiedFaceTools.Editor",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "VRC.SDKBase.Editor.BuildPipeline"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll",
+        "VRCSDKBase.dll",
+        "VRCSDK3A.dll",
+        "VRCSDKBase-Editor.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

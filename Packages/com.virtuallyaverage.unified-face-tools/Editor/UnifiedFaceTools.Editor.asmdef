@@ -1,0 +1,23 @@
+{
+    "name": "UnifiedFaceTools.Editor",
+    "rootNamespace": "UnifiedFaceTools.Editor",
+    "references": [
+        "UnifiedFaceTools.Core",
+        "UnifiedFaceTools.Runtime",
+        "VRC.SDKBase.Editor.BuildPipeline"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "VRCSDKBase.dll",
+        "VRCSDKBase-Editor.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
